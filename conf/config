@@ -1,0 +1,24 @@
+#!/usr/bin/env python3
+
+SAMPLE_PAIRS = {
+    "A":   ("0",    "8"),
+    "B":   ("0",    "8"),
+    "C":   ("0",    "8"),
+    "D":   ("0",    "8"),
+    }
+
+
+# Path
+hg38_FA="/(yourPath)/hg38UCSC/Sequence/WholeGenomeFasta/genome.fa"
+hg38_BWAIndex_PATH="/(yourPath)/hg38UCSC/Sequence/BWAIndex/version0.6.0/genome.fa"
+blackListFile="annotation/GRCh38_unified_blacklist.sorted.bed"
+genomeChromSizes="annotation/hg38UCSC/Sequence/WholeGenomeFasta/genome.chrom.sizes"
+
+#BEDFpkmLt-0.1-1-Gt_Lgt50k
+BedFpkmGt1Lgt50k="annotation/HEK293Tregions/4.0.FpkmGt1_0.1-1_Lesst0.1/Lgt50k/HEK293T_highestFPKMperGene_Hg38.0base_FpkmGt1_Dgt2kclean_Lgt50k.bed"
+BedFpkm0d1_1Lgt50k="annotation/HEK293Tregions/4.0.FpkmGt1_0.1-1_Lesst0.1/Lgt50k/HEK293T_highestFPKMperGene_Hg38.0base_Fpkm0.1-1clean2_Lgt50k.bed"
+BedFpkmLt0d1Lgt50k="annotation/HEK293Tregions/4.0.FpkmGt1_0.1-1_Lesst0.1/Lgt50k/HEK293T_highestFPKMperGene_Hg38.0base_FpkmLesst0.1_clean_Lgt50k.bed"
+
+BedFpkmGt1Lgt50kHighEx="annotation/HEK293Tregions/4.0.FpkmGt1_0.1-1_Lesst0.1/Lgt50k/FpkmGt1_Lgt50k_HiMeLo/HEK293T_highestFPKMperGene_Hg38.0base_FpkmGt1_Dgt2kclean_Lgt50k_HighEx.bed"
+BedFpkmGt1Lgt50kMediumEx="annotation/HEK293Tregions/4.0.FpkmGt1_0.1-1_Lesst0.1/Lgt50k/FpkmGt1_Lgt50k_HiMeLo/HEK293T_highestFPKMperGene_Hg38.0base_FpkmGt1_Dgt2kclean_Lgt50k_MediumEx.bed"
+BedFpkmGt1Lgt50kLowEx="annotation/HEK293Tregions/4.0.FpkmGt1_0.1-1_Lesst0.1/Lgt50k/FpkmGt1_Lgt50k_HiMeLo/HEK293T_highestFPKMperGene_Hg38.0base_FpkmGt1_Dgt2kclean_Lgt50k_LowEx.bed"
