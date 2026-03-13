@@ -1,2 +1,2 @@
 # MGclick-seq
-Bioinformatics pipeline for processing and analyzing MGclick-seq data.
+Bioinformatics pipeline for processing and analyzing MGO-click-seq data.
